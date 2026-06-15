@@ -1,0 +1,8 @@
+JobApplication/
+**/target/
+**/*.class
+.idea/
+*.iml
+*.zip
+zipkin.jar
+*.jar
