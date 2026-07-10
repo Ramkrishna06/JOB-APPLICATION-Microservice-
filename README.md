@@ -1,4 +1,4 @@
-# Job Application Portal — Microservices Architecture
+# HireEase Portal — Microservices Architecture
 
 ## Architecture Diagram
 
